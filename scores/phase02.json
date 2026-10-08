@@ -1,0 +1,54 @@
+{
+  "phase": 2,
+  "title": "The Feedback Matrix: Explicit vs. Implicit",
+  "notebook": "02_phase2_feedback_matrix.ipynb",
+  "checks_passed": 7,
+  "checks_total": 7,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Feedback matrix built with rows=users, cols=movies",
+      "passed": true,
+      "detail": "610\u00d79724"
+    },
+    {
+      "check": "Pivot preserved every rating (nnz matches)",
+      "passed": true,
+      "detail": "nnz=100,836"
+    },
+    {
+      "check": "Exact sparsity computed and > 98%",
+      "passed": true,
+      "detail": "98.3000%"
+    },
+    {
+      "check": "Matrix values within rating scale",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Implicit binary matrix built (rating \u2265 4)",
+      "passed": true,
+      "detail": "nnz=48,580"
+    },
+    {
+      "check": "Implicit matrix is sparser than explicit (information dropped)",
+      "passed": true,
+      "detail": "99.1810% > 98.3000%"
+    },
+    {
+      "check": "Long-tail / selection-bias evidence computed",
+      "passed": true,
+      "detail": "top 10% movies = 60.0% of ratings"
+    }
+  ],
+  "metrics": {
+    "matrix_users": 610,
+    "matrix_items": 9724,
+    "nnz_explicit": 100836,
+    "sparsity_explicit_%": 98.3,
+    "nnz_implicit": 48580,
+    "sparsity_implicit_%": 99.181
+  },
+  "saved_at": "2026-10-08 02:54:18"
+}

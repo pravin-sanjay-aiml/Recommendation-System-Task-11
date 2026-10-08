@@ -1,0 +1,47 @@
+{
+  "phase": 1,
+  "title": "What Is a Recommendation System?",
+  "notebook": "01_phase1_recsys_basics.ipynb",
+  "checks_passed": 6,
+  "checks_total": 6,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "\u22654 real-world recommender examples (platform/query/item/family)",
+      "passed": true,
+      "detail": "6 examples"
+    },
+    {
+      "check": "Every example has all 4 fields filled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All 3 algorithm families classified with data needs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Dataset loaded (610 users, 9,742 movies, 100,836 ratings)",
+      "passed": true,
+      "detail": "610 users / 9742 movies / 100836 ratings"
+    },
+    {
+      "check": "Query/item mapped to dataset columns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Search vs. zero-query demo executed",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "n_examples": 6,
+    "n_users": 610,
+    "n_items": 9742,
+    "n_ratings": 100836
+  },
+  "saved_at": "2026-10-08 02:54:15"
+}

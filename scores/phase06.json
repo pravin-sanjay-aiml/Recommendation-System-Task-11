@@ -1,0 +1,58 @@
+{
+  "phase": 6,
+  "title": "Building User Profiles from Item Features",
+  "notebook": "06_phase6_user_profiles.ipynb",
+  "checks_passed": 8,
+  "checks_total": 8,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Profile built for a user from liked (\u22654) movies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Rating-weighted profile differs from the plain mean",
+      "passed": true,
+      "detail": "cos=0.99990"
+    },
+    {
+      "check": "Cold start handled: user with no history \u2192 None",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Recommendations exclude every already-rated movie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Top-10 produced for two different users",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Two users get visibly different lists (overlap \u2264 2/10)",
+      "passed": true,
+      "detail": "overlap=0/10"
+    },
+    {
+      "check": "Comedy user's recs lean Comedy (\u226560%)",
+      "passed": true,
+      "detail": "100%"
+    },
+    {
+      "check": "Action user's recs lean Action (\u226560%)",
+      "passed": true,
+      "detail": "100%"
+    }
+  ],
+  "metrics": {
+    "user_A": 89,
+    "user_B": 493,
+    "top10_overlap_A_vs_B": 0,
+    "A_comedy_share_in_recs": 1.0,
+    "B_action_share_in_recs": 1.0
+  },
+  "saved_at": "2026-10-08 02:54:43"
+}

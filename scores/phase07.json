@@ -1,0 +1,55 @@
+{
+  "phase": 7,
+  "title": "Strengths & Weaknesses of Content-Based Filtering",
+  "notebook": "07_phase7_strengths_weaknesses.ipynb",
+  "checks_passed": 6,
+  "checks_total": 6,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Strengths/weaknesses table with \u22653 of each",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Item cold-start demonstrated (new item gets neighbours)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "User cold-start demonstrated (no history \u2192 no profile)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Filter-bubble simulation ran for 10 rounds (pure)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Mitigation (MMR diversification) simulated and compared",
+      "passed": true,
+      "detail": "mean diversity MMR 0.659 vs pure 0.158"
+    },
+    {
+      "check": "Collaborative-filtering next step stated",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "pure_distinct_genres_start_end": [
+      10,
+      4
+    ],
+    "pure_diversity_start_end": [
+      0.249,
+      0.155
+    ],
+    "mmr_diversity_start_end": [
+      0.699,
+      0.652
+    ]
+  },
+  "saved_at": "2026-10-08 02:54:46"
+}

@@ -1,0 +1,94 @@
+{
+  "phase": 9,
+  "title": "Exercises (all 5)",
+  "notebook": "09_exercises.ipynb",
+  "checks_passed": 15,
+  "checks_total": 15,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Ex1: three item profiles (none / scaled / decade) built and compared",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ex1: year feature changes the recommendations (overlap < 1)",
+      "passed": true,
+      "detail": "[1.0, 0.255, 0.313]"
+    },
+    {
+      "check": "Ex1: decade encoding brings recommendations closer in era",
+      "passed": true,
+      "detail": "[16.47, 5.76, 7.89]"
+    },
+    {
+      "check": "Ex2: cosine vs Euclidean really disagree on raw multi-hot vectors",
+      "passed": true,
+      "detail": "1.7% of top-1 results"
+    },
+    {
+      "check": "Ex2: identical rankings on unit-length TF-IDF (0% real disagreement)",
+      "passed": true,
+      "detail": "tie-aware 0.0% (naive 0.8% = arbitrary tie-breaks)"
+    },
+    {
+      "check": "Ex3: 'more like this' returns 10 items with explanations for 2 movies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ex3: the seed movie is never in its own list",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ex4: new user has no profile (cold start reproduced)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ex4: popularity (Bayesian-average) fallback returns 10 movies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ex4: onboarding quiz bootstraps a profile and recommendations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Ex4: hybrid at k=0 equals popularity; improves with history",
+      "passed": true,
+      "detail": "k=0: 0.0734 \u2192 k=50: 0.0793"
+    },
+    {
+      "check": "Ex4: profile coverage grows with history (0% at k=0 \u2192 >90% at k=50)",
+      "passed": true,
+      "detail": "[0.0, 59.0, 73.0, 84.0, 91.0, 98.0, 99.0, 100.0]"
+    },
+    {
+      "check": "Ex4: blended model beats popularity once users have \u226520 ratings",
+      "passed": true,
+      "detail": "0.0774 vs 0.0734"
+    },
+    {
+      "check": "Ex5: dropping IDF changes the lists (genres-only and genres+tags)",
+      "passed": true,
+      "detail": "[28.3, 37.7]"
+    },
+    {
+      "check": "Ex5: validation metrics reported for both variants",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "ex1_overlap_scaled_year": 0.255,
+    "ex1_overlap_decade": 0.313,
+    "ex2_top1_disagreement_raw_multihot_%": 1.7,
+    "ex2_top1_disagreement_tfidf_%": 0.0,
+    "ex5_lists_changed_genres_only_%": 28.3,
+    "ex5_lists_changed_genres_tags_%": 37.7
+  },
+  "saved_at": "2026-10-08 02:55:47"
+}

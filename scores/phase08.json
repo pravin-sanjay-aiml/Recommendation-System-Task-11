@@ -1,0 +1,99 @@
+{
+  "phase": 8,
+  "title": "Capstone: End-to-End Content-Based Recommender",
+  "notebook": "08_phase8_capstone.ipynb",
+  "checks_passed": 10,
+  "checks_total": 10,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Reusable pipeline class + recommend_for_user(user_id, top_n) works",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Already-rated movies excluded for ALL 610 users",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Tested on 3 different users with explanations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Recommendations match each user's top liked genres (\u226560%)",
+      "passed": true,
+      "detail": "{89: 1.0, 493: 1.0, 74: 1.0}"
+    },
+    {
+      "check": "Class output equals the explicit cosine formula (Phase 6)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Cold-start user handled with popularity fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Time-based train/val/test evaluation executed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Content-based beats random on held-out data (NDCG@10 \u2265 5\u00d7 random)",
+      "passed": true,
+      "detail": "0.0135 vs 0.0003"
+    },
+    {
+      "check": "Tuning on validation improved the pure content model on TEST",
+      "passed": true,
+      "detail": "0.0199 vs 0.0135"
+    },
+    {
+      "check": "Timing measured + scaling bottlenecks documented",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "TEST NDCG@10 | Random": 0.0003,
+    "TEST HitRate@10 | Random": 0.0034,
+    "TEST Precision@10 | Random": 0.0003,
+    "TEST Recall@10 | Random": 0.0003,
+    "TEST NDCG@10 | Popularity": 0.0567,
+    "TEST HitRate@10 | Popularity": 0.2379,
+    "TEST Precision@10 | Popularity": 0.0383,
+    "TEST Recall@10 | Popularity": 0.0466,
+    "TEST NDCG@10 | Content (genres only, spec)": 0.0135,
+    "TEST HitRate@10 | Content (genres only, spec)": 0.0828,
+    "TEST Precision@10 | Content (genres only, spec)": 0.0097,
+    "TEST Recall@10 | Content (genres only, spec)": 0.0104,
+    "TEST NDCG@10 | Content tuned (no popularity)": 0.0199,
+    "TEST HitRate@10 | Content tuned (no popularity)": 0.1121,
+    "TEST Precision@10 | Content tuned (no popularity)": 0.0136,
+    "TEST Recall@10 | Content tuned (no popularity)": 0.0139,
+    "TEST NDCG@10 | Content tuned + popularity prior": 0.0607,
+    "TEST HitRate@10 | Content tuned + popularity prior": 0.281,
+    "TEST Precision@10 | Content tuned + popularity prior": 0.0438,
+    "TEST Recall@10 | Content tuned + popularity prior": 0.0543,
+    "final_model_config": {
+      "tag_weight": 0.0,
+      "year": "decade",
+      "mode": "liked",
+      "decay_tau": 1,
+      "pop_weight": 0.0
+    },
+    "hybrid_config": {
+      "tag_weight": 0.0,
+      "year": "decade",
+      "mode": "liked",
+      "decay_tau": 10,
+      "pop_weight": 4.0
+    },
+    "latency_ms_per_user": 2.6,
+    "fit_seconds": 0.08
+  },
+  "saved_at": "2026-10-08 02:55:36"
+}

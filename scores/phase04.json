@@ -1,0 +1,59 @@
+{
+  "phase": 4,
+  "title": "Representing Text Items: TF-IDF",
+  "notebook": "04_phase4_tfidf.ipynb",
+  "checks_passed": 8,
+  "checks_total": 8,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Manual TF-IDF equals scikit-learn on toy corpus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "TF-IDF matrix has one row per movie",
+      "passed": true,
+      "detail": "(9742, 19)"
+    },
+    {
+      "check": "Vocabulary inspected (genre terms only, no filler words)",
+      "passed": true,
+      "detail": "19 terms"
+    },
+    {
+      "check": "Rows are L2-normalised",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "IDF lowers common terms: drama/comedy have the lowest IDF",
+      "passed": true,
+      "detail": "['drama', 'comedy']"
+    },
+    {
+      "check": "Rare genres get the highest weights",
+      "passed": true,
+      "detail": "filmnoir"
+    },
+    {
+      "check": "Top-weighted terms inspected for 3 sample items",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Tag-based TF-IDF built (richer text features)",
+      "passed": true,
+      "detail": "(9742, 723)"
+    }
+  ],
+  "metrics": {
+    "tfidf_shape": [
+      9742,
+      19
+    ],
+    "genre_vocab_size": 19,
+    "tag_vocab_size": 723
+  },
+  "saved_at": "2026-10-08 02:54:26"
+}

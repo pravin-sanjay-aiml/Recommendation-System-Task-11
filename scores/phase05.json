@@ -1,0 +1,56 @@
+{
+  "phase": 5,
+  "title": "Cosine Similarity & Ranking Items",
+  "notebook": "05_phase5_cosine_similarity.ipynb",
+  "checks_passed": 8,
+  "checks_total": 8,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Dot-product vs cosine demo shows cosine ignores magnitude",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Pairwise similarity matrix is n\u00d7n and symmetric",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Diagonal \u2248 1 for every movie that has genres",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Manual cosine equals sklearn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Top-10 produced for \u22652 seed movies (3 shown)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Seed movie never recommended to itself",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Neighbours share the seed's genres (mean Jaccard \u2265 0.6)",
+      "passed": true,
+      "detail": "0.965"
+    },
+    {
+      "check": "Tags variant built and compared",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "genre_overlap_genres_only": 0.965,
+    "genre_overlap_genres_plus_tags": 0.96,
+    "sim_matrix_seconds": 1.67
+  },
+  "saved_at": "2026-10-08 02:54:40"
+}

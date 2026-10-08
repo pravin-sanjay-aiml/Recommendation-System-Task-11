@@ -1,0 +1,51 @@
+{
+  "phase": 3,
+  "title": "Content-Based Filtering: Core Idea & Item Profiles",
+  "notebook": "03_phase3_item_profiles.ipynb",
+  "checks_passed": 7,
+  "checks_total": 7,
+  "score": 100.0,
+  "checks": [
+    {
+      "check": "Multi-hot table covers all movies",
+      "passed": true,
+      "detail": "9742 rows"
+    },
+    {
+      "check": "Row sums equal number of genres for every movie",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Genre columns are strictly 0/1",
+      "passed": true,
+      "detail": "19 genre columns"
+    },
+    {
+      "check": "Release year extracted (only a handful missing)",
+      "passed": true,
+      "detail": "13 missing \u2192 median-filled"
+    },
+    {
+      "check": "Year scaled to [0, 1] before combining",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Toy Story vector matches its genres exactly",
+      "passed": true,
+      "detail": "['Adventure', 'Animation', 'Children', 'Comedy', 'Fantasy']"
+    },
+    {
+      "check": "Item cold-start demo: unrated new item gets neighbours",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "metrics": {
+    "n_genre_columns": 19,
+    "n_movies_profiled": 9742,
+    "movies_without_genre": 34
+  },
+  "saved_at": "2026-10-08 02:54:24"
+}
